@@ -1,5 +1,5 @@
 context:
-  version: "2.3.2"
+  version: "3.0.0"
 
 package:
   name: chronos-forecasting
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/chronos-forecasting/chronos_forecasting-${{ version }}.tar.gz
-  sha256: 910b0891310b74598a937bb9fe8447ea16393bcc2e1ad8d328c1f8099f909201
+  sha256: 0a2c3b164c4bbd8484d4669e6fa2ae138292a00178091deff47f0974021e0a8e
 
 build:
   noarch: python
